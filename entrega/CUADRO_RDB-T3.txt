@@ -1,0 +1,17 @@
+FILA PARA EL CUADRO DE PARÁMETROS / REGLAMENTO DEL PLAN ESPECÍFICO
+==================================================================
+Código de zona ........ RDB-T3
+Denominación .......... RESIDENCIAL DENSIDAD BAJA - TIPO 3
+Altura máxima ......... 3 pisos
+Lote mínimo ........... 90 m²
+Ámbito ................ Área del plano de ubicación (DWG), 11,84 ha brutas / 11,01 ha zonificadas
+                        (vías excluidas), al norte de la ciudad, aprox. E 675036–675276 / N 8490187–8490887
+                        (WGS84 UTM 18S). Vértices en vertices_area.csv.
+
+PENDIENTE DE COMPLETAR según el reglamento (mismos criterios que RDB / RDB-T1 / RDB-T2):
+  - Frente mínimo de lote
+  - Coeficiente de edificación
+  - % de área libre
+  - Retiros
+  - Estacionamientos
+  - Usos compatibles
